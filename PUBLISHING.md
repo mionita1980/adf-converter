@@ -13,6 +13,9 @@ npm login
 npm whoami
 npm config get registry
 
+#create `.npmrc` file with contents:
+#//registry.npmjs.org/:_authToken=npm_XXXXXXXXXXXXXXXXXXXXXX
+
 npm publish
 npm publish --dry-run
 npm publish --access public
