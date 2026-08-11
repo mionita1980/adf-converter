@@ -1,0 +1,48 @@
+{
+  "name": "@mionita1980/adf-converter",
+  "version": "0.1.0",
+  "description": "Convert between Markdown and Atlassian Document Format (ADF), in both directions",
+  "main": "src/convert.js",
+  "scripts": {
+    "test": "node test/test.js",
+    "prepublishOnly": "npm test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@atlaskit/adf-schema": "^56.7.1",
+    "@atlaskit/editor-json-transformer": "^9.2.0",
+    "@atlaskit/editor-markdown-transformer": "^6.2.0",
+    "prosemirror-markdown": "^1.13.5"
+  },
+  "bin": {
+    "adfconv": "bin/adfconv.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "keywords": [
+    "adf",
+    "atlassian",
+    "markdown",
+    "jira",
+    "confluence",
+    "cli",
+    "atlaskit",
+    "converter"
+  ],
+  "author": "mionita1980@proton.me",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mionita1980/adf-converter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mionita1980/adf-converter/issues"
+  },
+  "homepage": "https://github.com/mionita1980/adf-converter#readme"
+}
