@@ -5,17 +5,8 @@ Convert between Markdown and [Atlassian Document Format](https://developer.atlas
 ## Install
 
 ```bash
-npm install -g adf-converter
+npm install -g @mionita1980/adf-converter
 ```
-
-Or from source:
-
-```bash
-npm install
-npm link
-```
-
-Requires Node 18.3+ (uses the built-in `util.parseArgs`).
 
 ## Usage
 
